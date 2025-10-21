@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Liburanku — [Nama Anda]</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/
+ svg' viewBox='0 0 100 100'><text x='50' y='55' font-size='50' text
+anchor='middle'>🟣</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="brand">[Nama Anda]</h1>
+            <nav class="main-nav">
+                <a href="index.html">Beranda</a>
+                <a href="about.html">Tentang</a>
+                <a href="myHoliday.html">Liburanku</a>
+                <a href="registration.html">Daftar</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container gallery-page">
+        <h2>Galeri Liburan</h2>
+        <p>Berikut beberapa momen liburan saya. Klik gambar untuk melihat ukuran
+            penuh.</p>
+        <div class="gallery">
+            <!-- Minimal 7 gambar -->
+            <a href="/images/holiday1.jpg"><img src="/images/holiday1.jpg" alt="Pemandangan pantai" loading="lazy"></a>
+            <a href="/images/holiday2.jpg"><img src="/images/holiday2.jpg" alt="Sunset di bukit" loading="lazy"></a>
+            <a href="/images/holiday3.jpg"><img src="/images/holiday3.jpg" alt="Jalan 
+setapak hutan" loading="lazy"></a>
+            <a href="/images/holiday4.jpg"><img src="/images/holiday4.jpg" alt="Kota 
+tua malam hari" loading="lazy"></a>
+            <a href="/images/holiday5.jpg"><img src="/images/holiday5.jpg" alt="Pasar 
+lokal" loading="lazy"></a>
+            <a href="/images/holiday6.jpg"><img src="/images/holiday6.jpg" alt="Kopi 
+dan kafe" loading="lazy"></a>
+            <a href="/images/holiday7.jpg"><img src="/images/holiday7.jpg" alt="Jembatan gantung" loading="lazy"></a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year-gal"></span> [Nama Anda].</p>
+        </div>
+    </footer>
+    <script>document.getElementById('year-gal').textContent = new
+            Date().getFullYear();</script>
+</body>
+
+</html>

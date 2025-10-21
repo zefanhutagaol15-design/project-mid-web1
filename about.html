@@ -1,0 +1,77 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tentang — [Nama Anda]</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='55' font-size='50' text-anchor='middle'>🟣</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<h1 class="brand">[Nama Anda]</h1>
+<nav class="main-nav">
+<a href="index.html">Beranda</a>
+<a href="about.html">Tentang</a>
+<a href="myHoliday.html">Liburanku</a>
+<a href="registration.html">Daftar</a>
+</nav>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+</div>
+</header>
+
+
+<main class="container content">
+<section class="bio">
+<img src="/images/zefan_me.jpg" alt="Foto [Zefan rafelito halomoan]" class="bio-photo" width="150" height="200">
+<div class="bio-text">
+<h1>Perkenalkan</h1>
+<h2>Siapa saya?</h2>
+<h3>Ringkasan singkat</h3>
+<p>Saya [zefan rafelito halomoan], seorang [profesi / pelajar] dari [kota]. Saya tertarik pada pembuatan web yang bersih, cepat, dan aksesibel.</p>
+
+
+<h4>Perjalanan singkat</h4>
+<h5>Belajar & Projek</h5>
+<h6>Tujuan ke depan</h6>
+</div>
+</section>
+
+
+<section class="interests">
+<h2>Hobi & Minat</h2>
+<ol>
+<li>Mengumpulkan referensi desain (Moodboards & UI kits)</li>
+<li>Membangun mini-projects tiap bulan</li>
+<li>Mempelajari animasi CSS tingkat lanjut</li>
+</ol>
+
+
+<h3>Hal-hal yang saya nikmati (tidak berurutan)</h3>
+<ul>
+<li>Fotografi — dokumentasi momen</li>
+<li>Mendaki & alam — inspirasi warna</li>
+<li>Membaca buku non-fiksi singkat</li>
+</ul>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year-about"></span> [Nama Anda].</p>
+</div>
+</footer>
+
+
+<script>
+// small script for year & mobile nav
+document.getElementById('year').textContent = new Date().getFullYear();
+const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.main-nav');
+toggle.addEventListener('click', ()=>{
+const expanded = toggle.getAttribute('aria-expanded') === 'true' || false;
+toggle.setAttribute('aria-expanded', !expanded);
+nav.classList.toggle('open');
+});
+</script>
+</body>
+</html>
